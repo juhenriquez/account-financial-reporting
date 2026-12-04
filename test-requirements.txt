@@ -1,1 +1,0 @@
-odoo-addon-report_xlsx @ git+https://github.com/OCA/reporting-engine@refs/pull/1203/head#subdirectory=report_xlsx
